@@ -1,0 +1,49 @@
+{
+  "name": "@tir.jp/spa-basement",
+  "version": "1.0.0",
+  "description": "Set up the usual SPA html/ scaffold (for use with @tir.jp/spa-packager) and the initial-loading removal helper",
+  "keywords": [
+    "spa",
+    "scaffold",
+    "html",
+    "initial-loading"
+  ],
+  "homepage": "https://github.com/ayamada/spa-basement#readme",
+  "bugs": {
+    "url": "https://github.com/ayamada/spa-basement/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ayamada/spa-basement.git"
+  },
+  "type": "module",
+  "main": "index.mjs",
+  "exports": {
+    ".": "./index.mjs"
+  },
+  "bin": {
+    "spa-basement": "./cli.mjs"
+  },
+  "files": [
+    "cli.mjs",
+    "index.mjs",
+    "template",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test tests/*.test.mjs"
+  },
+  "author": "ayamada",
+  "contributors": [
+    "mac"
+  ],
+  "license": "Zlib",
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

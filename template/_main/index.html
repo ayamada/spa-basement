@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8" />
+<script>((p)=>{if(p!=='/'){history.replaceState(0,0,'..');const b=document.createElement('base');b.href=p;document.currentScript.after(b)}})(location.pathname)</script>
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" />
+<meta name="mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+<style>
+div#spa-basement-initial-loading {
+  position: absolute;
+  z-index: 2;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 5vw;
+  font-family: serif;
+  font-style: italic;
+}
+@keyframes spa-basement-skewing {
+  0%   { transform: rotate(0deg)   skew(0deg)   scaleY(1); }
+  50%  { transform: rotate(180deg) skew(180deg) scaleY(-1); }
+  100% { transform: rotate(360deg) skew(360deg) scaleY(1); }
+}
+div#spa-basement-initial-loading > span { display: inline-block; font-size: 3em; animation: spa-basement-skewing 2s infinite; }
+</style>
+</head><body>
+<div id="spa-basement-initial-loading" role="status"><span>L</span>oading</div>
+<script src="./m.js" type="module"></script>
+</body></html>
